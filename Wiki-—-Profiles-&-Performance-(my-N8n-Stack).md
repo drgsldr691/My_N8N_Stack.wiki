@@ -307,7 +307,6 @@ Remote GPU server | none | Tunnel or LAN to remote Ollama; keep stack local.
 
 
 <hr>
-<p><strong>Next:</strong> [[Environment Variables (Deep Dive)]]<br>
 <em>Last updated: Sep 13, 2025</em></p></body></html><!--EndFragment-->
 </body>
 </html>
